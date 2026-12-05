@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: hishel
-  version: 2.0.0
+  version: "2.1.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/hishel-${{ version }}.tar.gz
-  sha256: f043c88acf9b476fdbf203986253cd4e27e2468a3319b43c3946a641e1cb7696
+  sha256: 78fac1794f96e7bb3b352b15e11183bbd9391097f0ecbf3522c74b96b62f0501
 
 build:
   number: 0
